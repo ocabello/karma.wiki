@@ -3,6 +3,10 @@
 ### To switch branches
 git checkout "branch_name"
 
+### How to create a new branch
+* git checkout master
+* git checkout -b branch_name
+
 ### To commit to my own branch AND push changes to origin branch_name
 * git add .  
 * git status
@@ -39,4 +43,30 @@ git checkout "branch_name"
 * heroku apps:rename newname --app oldname
 * git remote rm heroku // next 2 lines updates remotes
 * heroku git:remote -a newname
+
+### How to undo/destroy a scaffold
+* rake db:migrate:down VERSION=20151203124
+* rake destroy scaffold User
+
+### How to commit deleted files
+* git add -u
+* git commit -am "comments"
+* git push -u origin master
+
+### How to commit untracked files
+* git add -A :/
+* git commit -am "comments"
+* git push -u origin karma_kai
+
+### How to generate new migration to add new columns to a table in DB
+* rails generate migration add_points_to_users points:integer
+* rake db:migrate
+
+### how to add new entry to DB from terminal
+* rails console
+* User.create(name: "Kai Kuroda",email: "asdf", points: 0)
+* exit
+
+### How to reset heroku DB
+* heroku pg:reset DATABASE --app karma2
 
