@@ -67,6 +67,11 @@ git checkout "branch_name"
 * User.create(name: "Kai Kuroda",email: "asdf", points: 0)
 * exit
 
+### how to fix ActiveRecord::PendingMigrationError after changing migration files [rake aborted! StandardError: An error has occurred, this and all later migrations canceled:]
+* //If you DON'T mind erasing data:
+* rake db:drop
+* rake db:create
+* rake db:migrate
+
 ### How to reset heroku DB
 * heroku pg:reset DATABASE --app karma2
-
